@@ -3,6 +3,7 @@
 I study Economic Analytics (2nd year) at Wroclaw University of Economics and Business. Most of my time goes into finance, quantitative modeling, and meteorology - especially severe storms and spatial data.
 
 **What I build:**
+- [beta-dcf-uncertainty]: OLS vs Student-t MLE CAPM beta estimation and 10,000-draw Monte Carlo DCF uncertainty on GPW equities (Python & Excel).
 - [B-Mapa](https://balubalowy.github.io/meteo-mapa/) - interactive synoptic and weather radar map for Poland (IDW interpolation, Marching Squares isobars, IMGW/METAR/EUMETSAT feeds, CSV export for R and Excel).
 - [B-Meteo](https://balubalowy.github.io/meteo/) - static convective meteorology portal with calculators, cloud taxonomy, and Python/GitHub Actions pipelines.
 - [B-Core](https://balubalowy.github.io/system/) - personal serverless PWA for tasks, recurring budgets, and SRS flashcards, hosted on GitHub Pages and Firebase so it costs nothing to run (not counting the time).
@@ -26,6 +27,7 @@ If you want to reach out, message me on LinkedIn or just open an issue in [B-Cor
 Studiuję Analitykę Gospodarczą (2. rok) na Uniwersytecie Ekonomicznym we Wrocławiu. Zajmuję się ekonomią, finansami i zjawiskami pogodowymi - szczególnie danymi przestrzennymi i burzami.
 
 **Nad czym pracuję:**
+- [beta-dcf-uncertainty] - artykuł naukowy na temat niepewności wyceny ze względu na błąd estymacji Bety.
 - [B-Mapa](https://balubalowy.github.io/meteo-mapa/) - interaktywna mapa synoptyczna i radarowa (interpolacja IDW, izobary Marching Squares, dane IMGW/METAR/EUMETSAT, eksport CSV do R i Excela).
 - [B-Meteo](https://balubalowy.github.io/meteo/) - statyczny portal konwekcyjny z kalkulatorami, bazą chmur i automatycznymi skryptami w Pythonie na GitHub Actions.
 - [B-Core](https://balubalowy.github.io/system/) - osobisty system produktywności i budżetu (PWA na Vanilla JS, Firebase i GitHub Actions), złożony tak, żeby wyszedł praktycznie darmowo (nie licząc włożonego czasu).
