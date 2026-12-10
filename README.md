@@ -17,7 +17,7 @@ I study Economic Analytics (2nd year) at Wroclaw University of Economics and Bus
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=flat&logo=firebase&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2671E5?style=flat&logo=githubactions&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
 
-If you want to reach out, message me on LinkedIn or just open an issue in [B-Core](https://github.com/balubalowy/system/issues) - I check it every day anyway.
+If you want to reach out, message me on [LinkedIn](https://www.linkedin.com/in/bartoszdrobisz) or just open an issue in [B-Core](https://github.com/balubalowy/system/issues) - I check it every day anyway.
 
 <details>
 <summary>Wersja polska</summary>
@@ -37,6 +37,6 @@ Studiuję Analitykę Gospodarczą (2. rok) na Uniwersytecie Ekonomicznym we Wroc
 - Ekonometria, badania operacyjne i analiza danych wielowymiarowych
 - Budowanie skryptów, modeli i map na realnych danych
 
-Jeśli chcesz się odezwać, najłatwiej przez LinkedIn albo po prostu przez issue w [B-Core](https://github.com/balubalowy/system/issues) - i tak tam zaglądam codziennie.
+Jeśli chcesz się odezwać, najłatwiej przez [LinkedIn](https://www.linkedin.com/in/bartoszdrobisz) albo po prostu przez issue w [B-Core](https://github.com/balubalowy/system/issues) - i tak tam zaglądam codziennie.
 
 </details>
